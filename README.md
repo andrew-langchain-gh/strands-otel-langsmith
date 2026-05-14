@@ -113,8 +113,3 @@ That's the entire integration. `StrandsTelemetry().setup_otlp_exporter()`
 configures a `BatchSpanProcessor` with the OTLP/HTTP exporter installed by the
 `strands-agents[otel]` extra; the standard env vars do the rest.
 
-## Gotcha: Tavily quota
-
-If your Tavily key is over its free-tier quota, the `web_search` tool returns
-the error string instead of raising. The trace is still emitted in full; the
-agent will simply explain to the user that search was unavailable.
