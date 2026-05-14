@@ -1,0 +1,12 @@
+[project]
+name = "strands-otel-langsmith"
+version = "0.1.0"
+description = "Strands agent emitting OpenTelemetry traces to LangSmith"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "strands-agents[anthropic,otel]>=1.0.0",
+    "tavily-python>=0.5.0",
+    "python-dotenv>=1.0.0",
+    "langsmith>=0.8.4",
+]
